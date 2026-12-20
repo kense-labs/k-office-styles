@@ -1,4 +1,4 @@
-namespace core;
+namespace office_styles_core;
 
 // id: 0=Normal(11pt), 1=Heading1(18pt,bold), 2=Heading2(14pt,bold), 3=Code(10pt)
 fn base_pt(style_id: i64) -> i64 {
