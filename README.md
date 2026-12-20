@@ -1,6 +1,6 @@
 # k-office-styles
 
-K1390 · 共享样式表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1390 · 共享样式表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 办公文档共享样式表解析器，沿样式继承链（子样式 -> 父样式 -> Normal 根样式）解析字号与加粗属性并拒绝未知样式 ID。
 
@@ -11,7 +11,7 @@ K1390 · 共享样式表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_styles;`：
 
 ```sh
-k add kense-labs/k-office-styles --version "^0.1.0"
+k add kense-labs/k-office-styles --version "^0.1.1"
 k lock
 k audit
 ```
