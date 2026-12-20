@@ -1,0 +1,8 @@
+{
+  "scope": "办公文档共享样式表解析器，沿样式继承链（子样式 -> 父样式 -> Normal 根样式）解析字号与加粗属性并拒绝未知样式 ID。",
+  "domain": "样式 ID（Normal/Heading/Quote/Code/未知）与局部覆写共 36 组共享样式查询验证。",
+  "mutant": [
+    "    let bold = if local_bold >= 0 { local_bold == 1 } else { base_bold };",
+    "    let bold = base_bold;"
+  ]
+}
