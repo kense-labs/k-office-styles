@@ -10,7 +10,7 @@ struct ResolvedStyle {
     bold:    bool = false,
 }
 
-fn styles_diagnostic(rc: i64) -> const u8[:] {
+inline fn styles_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown_style_id"; }
     if rc == 2 { return "invalid_style_override"; }
@@ -18,7 +18,7 @@ fn styles_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // local_bold: -1=inherit, 0=off, 1=on
-fn lookup_style(style_id: i64, local_pt: i64, local_bold: i64) -> ResolvedStyle {
+inline fn lookup_style(style_id: i64, local_pt: i64, local_bold: i64) -> ResolvedStyle {
     let base_pt = office_styles_core::base_pt(style_id);
     if base_pt == 0 {
         return ResolvedStyle { ok: false, rc: 1, .. };
